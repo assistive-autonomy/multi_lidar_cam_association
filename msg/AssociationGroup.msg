@@ -1,0 +1,5 @@
+std_msgs/Header header
+uint64 id
+multi_lidar_cam_association/AssociationEntry reference_lidar
+multi_lidar_cam_association/AssociationEntry[] associated_lidars
+multi_lidar_cam_association/AssociationEntry[] cameras

@@ -1,0 +1,71 @@
+/sensor/lidar/top/points:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/lidar/front/points:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/lidar/left/points:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/lidar/right/points:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/camera/fsp_l/image_rect_color/compressed:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/camera/lspf_r/image_rect_color/compressed:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/camera/lspr_l/image_rect_color/compressed:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/camera/rsp_l/image_rect_color/compressed:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/camera/rspr_r/image_rect_color/compressed:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/sensor/camera/rspf_l/image_rect_color/compressed:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: volatile
+
+/tf:
+  history: keep_last
+  depth: 100
+  reliability: reliable
+  durability: volatile
+
+/tf_static:
+  history: keep_last
+  depth: 300
+  reliability: reliable
+  durability: transient_local

@@ -1,0 +1,11 @@
+string name
+string topic
+string message_type
+builtin_interfaces/Time stamp
+int64 timestamp_offset_ms
+int64 delta_from_reference_ns
+int64 residual_ns
+uint64 source_record_index
+uint64 source_topic_index
+int64 source_recv_timestamp_ns
+int64 source_send_timestamp_ns

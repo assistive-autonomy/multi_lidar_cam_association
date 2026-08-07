@@ -1,0 +1,62 @@
+storage_id: mcap
+association_topic: /multi_lidar_cam_association/groups
+
+topics:
+  - name: /sensor/lidar/top/points
+    type: PointCloud2
+    sensor_name: top
+
+  - name: /sensor/lidar/front/points
+    type: PointCloud2
+    sensor_name: front
+    timestamp_offset_ms: -27
+
+  - name: /sensor/lidar/left/points
+    type: PointCloud2
+    sensor_name: left
+    timestamp_offset_ms: -14
+
+  - name: /sensor/lidar/right/points
+    type: PointCloud2
+    sensor_name: right
+    timestamp_offset_ms: 11
+
+  - name: /sensor/camera/fsp_l/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: fsp_l
+    timestamp_offset_ms: 70
+
+  - name: /sensor/camera/fsp_r/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: fsp_r
+    timestamp_offset_ms: 70
+
+  - name: /sensor/camera/rsp_l/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: rsp_l
+    timestamp_offset_ms: 20
+
+  - name: /sensor/camera/rsp_r/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: rsp_r
+    timestamp_offset_ms: 20
+
+  - name: /sensor/camera/lspf_r/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: lspf_r
+    timestamp_offset_ms: 51
+
+  - name: /sensor/camera/lspr_l/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: lspr_l
+    timestamp_offset_ms: 38
+
+  - name: /sensor/camera/rspf_l/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: rspf_l
+    timestamp_offset_ms: 88
+
+  - name: /sensor/camera/rspr_r/image_rect_color/compressed
+    type: CompressedImage
+    sensor_name: rspr_r
+    timestamp_offset_ms: 101
